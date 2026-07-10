@@ -1,0 +1,41 @@
+{
+  "total_files": 5,
+  "total_paragraphs": 4546,
+  "total_sentences": 601561,
+  "total_inversions": 51083,
+  "locative_inversions": 42130,
+  "non_locative_inversions": 8953,
+  "inversions_by_file": {
+    "text_acad_2000.txt": 10798,
+    "text_acad_2001.txt": 10264,
+    "text_acad_2002.txt": 10111,
+    "text_acad_2003.txt": 10038,
+    "text_acad_2004.txt": 9872
+  },
+  "complex_inversions_count": 36951,
+  "constituent_types": {
+    "PP (Complex Prepositional Phrase)": 31499,
+    "PP (Prepositional Phrase)": 3747,
+    "AdvP (Adverb Phrase)": 2994,
+    "AdvP (Existential)": 5623,
+    "Numeric Expression": 4581,
+    "AP (Adjective Phrase)": 1629,
+    "Coordinated Structure": 871,
+    "VP (Verb Phrase)": 139
+  },
+  "confidence_levels": {
+    "high": 27082,
+    "medium": 20942,
+    "low": 3059
+  },
+  "inversion_types": {
+    "complex_pp_inversion": 31499,
+    "pp_inversion": 3747,
+    "adv_inversion": 2994,
+    "existential": 5623,
+    "numeric_inversion": 4581,
+    "ap_inversion": 1629,
+    "coordinated_inversion": 871,
+    "vp_inversion": 139
+  }
+}

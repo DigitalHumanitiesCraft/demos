@@ -1,0 +1,75 @@
+{
+  "by_file": {
+    "text_acad_2000.txt": 10798,
+    "text_acad_2001.txt": 10264,
+    "text_acad_2002.txt": 10111,
+    "text_acad_2003.txt": 10038,
+    "text_acad_2004.txt": 9872
+  },
+  "by_confidence": {
+    "labels": [
+      "high",
+      "medium",
+      "low"
+    ],
+    "values": [
+      26812,
+      21217,
+      3054
+    ]
+  },
+  "by_constituent": {
+    "labels": [
+      "PP (Complex Prepositional Phrase)",
+      "PP (Prepositional Phrase)",
+      "AdvP (Adverb Phrase)",
+      "AdvP (Existential)",
+      "Numeric Expression",
+      "AP (Adjective Phrase)",
+      "Coordinated Structure",
+      "VP (Verb Phrase)"
+    ],
+    "values": [
+      31499,
+      3747,
+      2994,
+      5623,
+      4581,
+      1629,
+      871,
+      139
+    ]
+  },
+  "by_type": {
+    "labels": [
+      "complex_pp_inversion",
+      "pp_inversion",
+      "adv_inversion",
+      "existential",
+      "numeric_inversion",
+      "ap_inversion",
+      "coordinated_inversion",
+      "vp_inversion"
+    ],
+    "values": [
+      31499,
+      3747,
+      2994,
+      5623,
+      4581,
+      1629,
+      871,
+      139
+    ]
+  },
+  "by_locative": {
+    "labels": [
+      "Locative",
+      "Non-locative"
+    ],
+    "values": [
+      42130,
+      8953
+    ]
+  }
+}

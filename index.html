@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demos | Digital Humanities Craft</title>
+  <meta name="description" content="Interaktive Demos und Promptotypes von Digital Humanities Craft: digitale Editionen, Dashboards und Forschungswerkzeuge.">
+  <link rel="canonical" href="https://dhcraft.org/demos/">
+  <!-- Self-contained: keine Abhängigkeit von Assets der Hauptsite (Migration 2026-07) -->
+  <style>
+    :root {
+      --ink: #1e2749;
+      --purple: #8a4fa3;
+      --paper: #faf9f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 64px 0 32px; }
+    h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+    .sub { font-size: 17px; color: rgba(30, 39, 73, 0.75); max-width: 640px; margin: 0; }
+    .sub a { color: var(--purple); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 32px 0 64px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid rgba(30, 39, 73, 0.09);
+      border-radius: 14px;
+      padding: 22px 22px 18px;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      border-color: rgba(138, 79, 163, 0.4);
+      box-shadow: 0 10px 28px rgba(30, 39, 73, 0.08);
+    }
+    .card h2 { font-size: 17px; margin: 0 0 6px; color: var(--purple); }
+    .card p { font-size: 14.5px; margin: 0; color: rgba(30, 39, 73, 0.72); }
+    footer {
+      border-top: 1px solid rgba(30, 39, 73, 0.09);
+      padding: 28px 0 40px;
+      font-size: 14px;
+      color: rgba(30, 39, 73, 0.6);
+    }
+    footer a { color: var(--purple); }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Demos</h1>
+    <p class="sub">
+      Interaktive Demos und Promptotypes von <a href="https://dhcraft.org">Digital Humanities Craft</a>:
+      digitale Editionen, Dashboards und Forschungswerkzeuge, entstanden mit der
+      <a href="https://dhcraft.org/excellence/blog/Promptotyping/">Promptotyping-Methode</a>.
+      Quellcode auf <a href="https://github.com/DigitalHumanitiesCraft/demos">GitHub</a>.
+    </p>
+  </header>
+  <main class="wrap grid">
+    <a class="card" href="ChSl/">
+      <h2>ChSl · Historical Document Viewer</h2>
+      <p>Webbasierter Viewer für mittelalterliche slawische Handschriften mit Doppelansicht und Annotationen.</p>
+    </a>
+    <a class="card" href="badisches-wo%CC%88rterbuch/">
+      <h2>Badisches Wörterbuch Online</h2>
+      <p>Client-seitige Webanwendung zum Durchsuchen des Badischen Wörterbuchs mit erweiterter Suche.</p>
+    </a>
+    <a class="card" href="crown-dashboard-json-webapp/">
+      <h2>CROWN Dashboard</h2>
+      <p>Dashboard zu den Untersuchungsdaten des CROWN-Projekts rund um die Wiener Reichskrone.</p>
+    </a>
+    <a class="card" href="disco-invert/">
+      <h2>DISCO-INVERT</h2>
+      <p>Analyse syntaktischer Muster (Subjekt-Verb-Inversion) in Korpora des amerikanischen Englisch.</p>
+    </a>
+    <a class="card" href="hamlet-digital-edition-tei-to-frontend-webapp/">
+      <h2>Hamlet Digital Edition</h2>
+      <p>TEI-zu-Frontend-Experiment: eine digitale Hamlet-Edition direkt aus TEI-XML im Browser.</p>
+    </a>
+    <a class="card" href="imareal-room-object-webapp/">
+      <h2>IMAREAL Room-Object Treemap</h2>
+      <p>Treemap-Visualisierung von Raum-Objekt-Beziehungen aus historischen Quellen (IMAREAL).</p>
+    </a>
+    <a class="card" href="novela/">
+      <h2>NOVELA</h2>
+      <p>Digitale Editionsplattform zur Erkundung lateinischer Romane des 17. und 18. Jahrhunderts.</p>
+    </a>
+    <a class="card" href="subject-verb-inversion-finder/">
+      <h2>Subject-Verb Inversion Finder</h2>
+      <p>Werkzeug zur Identifikation und Analyse von Subjekt-Verb-Inversion in akademischen englischen Texten.</p>
+    </a>
+    <a class="card" href="szd-annotation-timeline/">
+      <h2>SZD Annotation Timeline</h2>
+      <p>Annotationswerkzeug für die Korrespondenz der Sammlung Stefan Zweig Digital.</p>
+    </a>
+    <a class="card" href="szd-dashboard/">
+      <h2>SZD Dashboard</h2>
+      <p>Dashboard mit Überblicksvisualisierungen zu Stefan Zweig Digital.</p>
+    </a>
+    <a class="card" href="the-one-snake-vibe-coding/">
+      <h2>The One Snake</h2>
+      <p>Vibe-Coding-Experiment: ein Snake-Spiel im Herr-der-Ringe-Universum, vom Wurm zum Drachen.</p>
+    </a>
+    <a class="card" href="web-diagram-webpage-workflow/">
+      <h2>Web Diagram Workflow</h2>
+      <p>Experiment zum Workflow von der Diagramm-Skizze zur fertigen Webseite.</p>
+    </a>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="https://dhcraft.org">dhcraft.org</a> ·
+      <a href="https://dhcraft.org/imprint/">Impressum</a> ·
+      <a href="https://github.com/DigitalHumanitiesCraft/demos">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
